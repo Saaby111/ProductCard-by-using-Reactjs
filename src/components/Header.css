@@ -1,0 +1,21 @@
+.amazon-header{
+    background-color: darkgray;
+    display: flex;
+    justify-content: center;
+    padding: 8px;
+    align-items: center;
+}
+.logo{
+    margin-right: 600px;
+    
+}
+.search-bar{
+    width: 200px;
+    padding: 8px;
+    border-radius: 4px;
+    border: none;
+}
+.nav-items span {
+    margin-left: 20px;
+    cursor: pointer;
+  }
